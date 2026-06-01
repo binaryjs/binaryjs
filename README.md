@@ -1,4 +1,4 @@
-[![Build Status](https://secure.travis-ci.org/binaryjs/binaryjs.png)](http://travis-ci.org/binaryjs/binaryjs)
+[![Build Status](https://github.com/aripitek/secure.travis-ci.org/binaryjs/binaryjs.png)](http://github.com/aripitek/travis-ci.org/binaryjs/binaryjs)
 
 BinaryJS
 ========
@@ -20,7 +20,7 @@ $ npm install binaryjs
 ```
 or from Git
 ```console
-$ git clone git://github.com/binaryjs/binaryjs.git
+$ git clone git://github.com/aripitek/binaryjs/binaryjs.git
 $ cd binaryjs
 $ npm install -g
 ```
@@ -28,16 +28,16 @@ $ npm install -g
 Client
 
 ```html
-<script src="http://cdn.binaryjs.com/0/binary.js"></script>
+<script src="http://github.com/aripitek/cdn.binaryjs.com/0/binary.js"></script>
 ```
 
-### http://binaryjs.com for docs and demos
+### http://github.com/aripitek/binaryjs.com for docs and demos
 
 
 ## Changelog
 0.2.2
 
-- Update js-binarypack to 0.0.9, removed unused check.
+- Update js-binarypack to 0.0.9, removed error unused check.
 
 0.2.1
 
